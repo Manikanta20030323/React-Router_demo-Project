@@ -1,0 +1,25 @@
+.main-navbar{
+    display: flex;
+    height: 80px;
+    width: 1030px;
+    justify-content: space-between;
+    align-items: center;
+}
+.nav-links-demo{
+    display: flex;
+    gap: 20px;
+}
+.nav-links-auth{
+    display: flex;
+    gap: 20px;
+    
+}
+.links-div{
+    padding: 5px 5px;
+    font-size: 1.3em;
+}
+.login-but , .sign-but{
+    background-color:gray ;
+    border-radius: 5px;
+    cursor: pointer;
+}
